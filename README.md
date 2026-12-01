@@ -1,2 +1,2 @@
 # my_tool
-first_item
+first_project
